@@ -1,19 +1,122 @@
 <!DOCTYPE html>
 <html lang="en">
 
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Tech2etc Ecommerce Tutorial</title>
-        <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech2etc Ecommerce Tutorial</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
 
-        <link rel="stylesheet" href="style.css">
-    </head>
+<body>
+    <section id="header">
+        <a href="#"><img src="img/logo.png" class="logo" alt=""></a>
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" ="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
+            </ul>
+        </div>
+    </section>
 
-    <body>
+    <section id="bannerShop" class="section-s1">
+        <h4><a href="index.html">Home</a> / Shop</h4>
+        <h2>Shop</h2>
+    </section>
 
-        <script src="script.js"></script>
-    </body>
+    <section id="shop" class="section-p1">
+        <h2>Featured Products</h2>
+        <p>Explore our latest collection</p>
+        <div class="search-bar">
+            <input type="text" placeholder="Search for products...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+        <div class="shop-container">
+            <div class="filter-sidebar">
+                <h3>Filter by Category</h3>
+                <ul>
+                    <li><a href="#">T-Shirts</a></li>
+                    <li><a href="#">Dresses</a></li>
+                    <li><a href="#">Hoodies</a></li>
+                    <li><a href="#">Sneakers</a></li>
+                </ul>
+            </div>
+            <div class="pro-container">
+                <div class="pro">
+                    <img src="img/products/f1.jpg" alt="Cartoon Astronaut T-Shirt">
+                    <div class="des">
+                        <span>adidas</span>
+                        <h5>Cartoon Astronaut T-Shirt</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <h4>$78</h4>
+                    </div>
+                    <a href="#" class="cart"><i class="fas fa-shopping-cart"></i></a>
+                </div>
+                <div class="pro">
+                    <img src="img/products/f2.jpg" alt="Floral Summer Dress">
+                    <div class="des">
+                        <span>Zara</span>
+                        <h5>Floral Summer Dress</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4>$65</h4>
+                    </div>
+                    <a href="#" class="cart"><i class="fas fa-shopping-cart"></i></a>
+                </div>
+                <div class="pro">
+                    <img src="img/products/f3.jpg" alt="Graphic Hoodie">
+                    <div class="des">
+                        <span>Nike</span>
+                        <h5>Graphic Hoodie</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <h4>$92</h4>
+                    </div>
+                    <a href="#" class="cart"><i class="fas fa-shopping-cart"></i></a>
+                </div>
+                <div class="pro">
+                    <img src="img/products/f4.jpg" alt="Casual Sneakers">
+                    <div class="des">
+                        <span>Puma</span>
+                        <h5>Casual Sneakers</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <h4>$120</h4>
+                    </div>
+                    <a href="#" class="cart"><i class="fas fa-shopping-cart"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
 
 </html>
